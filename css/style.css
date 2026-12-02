@@ -121,6 +121,8 @@ header > nav {
     background-color: #EDEBE8;
 }
 
+/*
+
 /* Samler overskrift, brødtekst og knap i venstre side */
 .hero-text {
     width: 480px;
@@ -229,6 +231,41 @@ header > nav {
     align-items: center; 
     gap: 15px;
 }
+
+/*farve prikker ved højttaleren*/
+.farve-prikker {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+    margin-left: 750px;
+}
+
+.farve-prik {
+    width: 45px;
+    height: 45px; 
+    border-radius: 50%;
+    border: 1px solid #777;
+    display: block;
+}
+
+/* prikkernes farver */
+.prik-1 {
+    background-color: #C8CEC0;
+}
+
+.prik-2 {
+    background-color: #E0C1C8;
+}
+
+.prik-3 {
+    background-color: #EAE2ED;
+}
+
+.prik-4 {
+    background-color: #f1eee5;
+}
+
 /* ========================================
    RETAILER SEKTION
    Logoer for forhandlere af LUMINA Audio
