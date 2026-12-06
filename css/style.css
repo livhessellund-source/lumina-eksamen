@@ -197,7 +197,7 @@ header > nav {
     border: none;
     border-radius: 30px;
 
-    background-color: #1F1D1A;
+    background-color: #685D54;
     color: #FFFFFF;
 
     font-family: "Manrope", sans-serif;
@@ -215,7 +215,7 @@ header > nav {
     border: none;
     border-radius: 30px;
 
-    background-color:#1F1D1A;
+    background-color:#685D54;
     color:#FFFFFF;
 
     font-family: "Manrope", sans-serif;
@@ -382,12 +382,12 @@ header > nav {
 }
 /* Placering af venstre pil */
 .carousel-arrow-left {
-    left: 136px;
+    left: 50px;
 }
 
 /* Placering af højre pil */
 .carousel-arrow-right {
-    right: 136px;
+    right: 50px;
 }
 
 /* Laver pilesymbolet inde i de runde knapper */
@@ -625,19 +625,19 @@ header > nav {
 .reviews-summary {
    position: relative;
    z-index: 2;
-   width: 85%;
+   width: 90%;
    margin: 0 auto 35px;
-   padding: 20%;
-   min-height: 70px;
+   padding: 30px 45px;
+   min-height: 120px;
    box-sizing: border-box;
 
    display: flex;
    align-items: center;
    justify-content: space-between;
 
-   background: rgba(255, 255, 255, 0.35);
+   background: rgba(255, 255, 255, 0.30);
    backdrop-filter: blur(8px);
-   border: 1px solid rgba(255, 255, 255, 0,6); 
+   border: 1px solid rgba(255, 255, 255, 0.6); 
    border-radius: 25px; 
 };
     
@@ -671,22 +671,18 @@ header > nav {
 /* ========================================
    REVIEW CARDS
    ======================================== */
-
-.review-cards {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    background: #eae2ed;
-    padding: 40px 50px;
-}
-
+   
 .review-cards-container {
     display: flex;
     flex-direction: row;
     gap: 20px;
     width: 100%;
-    background: #EAE2ED;
+    background: rgba(255, 255, 255, 0.30);
     padding: 40px 50px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.55); 
+    border-radius: 25px;
 }
 
 .review-card {
