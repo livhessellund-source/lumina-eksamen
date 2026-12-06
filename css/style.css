@@ -716,12 +716,25 @@ header > nav {
 
 /* Opbygger footeren i tre områder og placerer dem vandret med afstand imellem */
 footer {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 40px;
     padding: 64px 120px;
     background-color: #685D54;
     color: #fff;
+    min-height: 500px;
+    height: 500px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.footer-brand {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 /* Gør alle links i footeren hvide og fjerner standard-understregningen */
@@ -734,7 +747,7 @@ footer a {
 .footer-brand > a {
     display: flex;
     align-items: center;
-    gap: 14px;
+    height: auto;
 }
 
 /* Styrer størrelsen på det hvide LUMINA-logo */
@@ -756,7 +769,10 @@ footer a {
 
 /* Styling af copyright-teksten under logoet */
 .footer-brand > p {
-    margin: 20px 0 0;
+    position: absolute;
+    left: 120px;
+    bottom: 40px;
+    margin: 0;
     font-family: "Manrope", sans-serif;
     font-size: 13px;
     font-weight: 400;
@@ -766,6 +782,9 @@ footer a {
 
 /* Placerer ikonerne til sociale medier ved siden af hinanden */
 .footer-socials {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
     display: flex;
     align-items: center;
     gap: 16px;
@@ -805,3 +824,57 @@ footer a {
     line-height: 20px;
     opacity: .7;
 }
+
+/* Rykker tekst længere ned i footeren, så det ikke sidder ved logoet */ 
+.footer-socials {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    align-self: start;
+    margin: 0;
+}
+
+/* til højre */
+.footer-links {
+    grid-column: 3;
+    grid-row: 1/3;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    height: 100%;
+}
+
+.footer-links > p {
+    margin-top: auto;
+}
+
+/*Extra footer links */
+.footer-extra-links {
+    display: flex;
+    gap: 120px;
+    margin-top: 80px;
+    color: #fff;
+    grid-column: 1/3;
+    grid-row: 2;
+    align-self: start;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.footer-column a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+
